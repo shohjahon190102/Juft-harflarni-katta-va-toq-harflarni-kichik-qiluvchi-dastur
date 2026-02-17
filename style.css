@@ -1,0 +1,15 @@
+#conteyner{
+    text-align: center;
+}
+#output{
+    border: 1px solid black;
+    width: 200px;
+    margin-top: 20px;
+}
+.bosh{
+    display: grid;
+  grid-template-columns: 20% 20%;   
+}
+#btn{
+    width: 90px;
+}
